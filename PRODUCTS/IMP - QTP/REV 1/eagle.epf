@@ -1,0 +1,19 @@
+[Eagle]
+Version="06 06 00"
+Platform="Mac OS X"
+Serial="7005BA4070-LSR-WLM-1CP"
+Globals="Globals"
+Desktop="Desktop"
+
+[Globals]
+AutoSaveProject=1
+
+[Win_1]
+Type="Control Panel"
+Loc="360 248 1350 818"
+State=2
+Number=0
+
+[Desktop]
+Screen="1440 900"
+Window="Win_1"
